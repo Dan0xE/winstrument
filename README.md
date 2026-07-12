@@ -9,6 +9,7 @@ It is triggered by various kernel->user mode transitions, such as:
 - System call
 - Exceptions
 - User APC
+
 In practice, it is often used to hook return from system calls.
 
 ## Usage
@@ -34,4 +35,4 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-Also see the [examples](https://github.com/0x1F9F1/winstrument/tree/main/examples) directory.
+Also see the [examples](./examples/) directory.
