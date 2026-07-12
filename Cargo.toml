@@ -1,0 +1,22 @@
+[package]
+name = "winstrument"
+version = "1.0.0"
+edition = "2024"
+authors = ["Yurii Antoniuk <imunproductive@gmail.com>"]
+license = "Unlicense"
+description = "A tiny Rust library to set undocumented Windows process instrumentation callback"
+homepage = "https://github.com/imunproductive/winstrument"
+repository = "https://github.com/imunproductive/winstrument"
+readme = "README.md"
+
+[dependencies]
+defer-rs = "0.1"
+thiserror = "2.0"
+ntapi = "0.4"
+windows-strings = "0.5"
+windows = { version = "0.62", features = [
+  "Win32_System_LibraryLoader",
+  "Win32_System_Diagnostics_Debug",
+  "Win32_System_Kernel",
+  "std",
+] }
